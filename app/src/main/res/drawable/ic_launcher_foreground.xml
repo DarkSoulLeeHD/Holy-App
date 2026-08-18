@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Glow Ring -->
+    <path
+        android:fillColor="#1A00FF88"
+        android:strokeColor="#00FF88"
+        android:strokeWidth="2"
+        android:pathData="M54,20 A34,34 0 1 1 53.99,20 Z" />
+    
+    <!-- Lightning Bolt Neon Core -->
+    <path
+        android:fillColor="#00FF88"
+        android:pathData="M56,28 L38,52 L52,52 L46,78 L68,50 L54,50 Z" />
+
+    <!-- Accent Sparks -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M33,36 L36,36 L36,39 L33,39 Z" />
+    <path
+        android:fillColor="#FF66B2"
+        android:pathData="M73,64 L76,64 L76,67 L73,67 Z" />
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M70,36 L73,36 L73,39 L70,39 Z" />
+</vector>
