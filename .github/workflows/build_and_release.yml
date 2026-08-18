@@ -10,6 +10,9 @@ jobs:
     name: Build Debug & Release APK
     runs-on: ubuntu-latest
 
+    permissions:
+      contents: write
+
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -40,4 +43,15 @@ jobs:
           name: REMIX-HOLY-app-debug
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: REMIX HOLY App v1.0.${{ github.run_number }}
+          body: "Download der fertigen REMIX HOLY Android APK"
+          files: app/build/outputs/apk/debug/*.apk
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
 
